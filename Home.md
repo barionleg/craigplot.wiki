@@ -9,3 +9,6 @@ https://barionleg.github.io/craigplot/craigplot.html
 
 <img width="956" height="441" alt="image" src="https://github.com/user-attachments/assets/060252fc-a0cb-45bd-be6e-e19a534105de" />
 
+clicked c after max zoom (10)
+
+<img width="957" height="438" alt="image" src="https://github.com/user-attachments/assets/d8df979e-305e-4e14-9ec7-e1bee6120970" />
