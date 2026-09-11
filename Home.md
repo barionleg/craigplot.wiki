@@ -22,6 +22,11 @@ clicked c after max zoom (10), works only c too
 ___
 ___
 
+https://barionleg.github.io/craigplot/chemrxiv.14215964.v1.pdf
+
+<img width="813" height="538" alt="image" src="https://github.com/user-attachments/assets/34ccbefb-b705-4c7d-97b1-7468e6efd456" />
+
+
 https://barionleg.github.io/craigplot/1757430253-basic-medicinal-chemistry-principles.pdf
 
 <img width="707" height="500" alt="image" src="https://github.com/user-attachments/assets/2a63ebd2-7675-4ce6-9d31-0cdc170e08d8" />
