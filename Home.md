@@ -13,6 +13,8 @@ https://barionleg.github.io/craigplot/craigplot.html
 
 <img width="956" height="441" alt="image" src="https://github.com/user-attachments/assets/060252fc-a0cb-45bd-be6e-e19a534105de" />
 
+Hammett σ ρ (Hammett sigma Rho, so called *p*)
+
 [Уравнение_Гаммета](https://ru.wikipedia.org/wiki/Уравнение_Гаммета)
 
 [Hammett equation, with some substituent constants](https://ja.wikipedia.org/wiki/ハメット則)
