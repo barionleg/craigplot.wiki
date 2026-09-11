@@ -13,7 +13,7 @@ https://barionleg.github.io/craigplot/craigplot.html
 
 <img width="956" height="441" alt="image" src="https://github.com/user-attachments/assets/060252fc-a0cb-45bd-be6e-e19a534105de" />
 
-Hammett σ ρ (Hammett sigma Rho, so called ~~p~~)
+Hammett σ ρ (Hammett sigma Rho, so called ~~P~~; I will not explicate, because it need to knew same language quantitys intuitivelly, or genetic involved by generations; examples: when we are in extremly miljö, habitate, with more then normal wind, in a few generation our eyes goes like Saami People have, or JÅPøнic, Japonic; when sun burning our skin, in a few generation our organisme made a special filter to save or schutz the skin; contrare, when we goes to Nord, our organisme in a few generation trys to delete all filters, to avoid D vitamin deficit to achive solar light normas; and many other examples; but I want to talk about intuitive language knowledges: it also needed a few generation of academic grand parants to get that nivåer! So think twice, untill you decide to kill a sciensists, to get those "garbidge" ... you killing whole population of that Space Ship; organism can't function without a brain; if you place a muscules instead of a brain, nothing will send a signals by neirons to that muscules; do not forget, that so called "AI", knows what programist placed in, like a tensors & such ... I try to not use "simulated intelect", just once I try, untill I understood ...)
 
 [Уравнение_Гаммета](https://ru.wikipedia.org/wiki/Уравнение_Гаммета)
 
