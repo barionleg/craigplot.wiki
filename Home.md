@@ -15,6 +15,25 @@ clicked c after max zoom (10), works only c too
 
 ## [Hansch](https://en.wikipedia.org/wiki/Corwin_Hansch) pi & Hammet Sigma p
 
+___
+___
+
+https://barionleg.github.io/craigplot/1757430253-basic-medicinal-chemistry-principles.pdf
+
+<img width="707" height="500" alt="image" src="https://github.com/user-attachments/assets/2a63ebd2-7675-4ce6-9d31-0cdc170e08d8" />
+
+___
+___
+
+# var info='6277 substituents';
+
+https://barionleg.github.io/craigplot/rgroups.js
+
+<img width="801" height="531" alt="image" src="https://github.com/user-attachments/assets/8e046f81-3377-4fb8-8911-dce466f57486" />
+
+___
+___
+
 
 https://www.bohrium.com/en/sciencepedia/feynman/keyword/hansch_equation
 
