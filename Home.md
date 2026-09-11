@@ -13,6 +13,20 @@ https://barionleg.github.io/craigplot/craigplot.html
 
 <img width="956" height="441" alt="image" src="https://github.com/user-attachments/assets/060252fc-a0cb-45bd-be6e-e19a534105de" />
 
+[Уравнение_Гаммета](https://ru.wikipedia.org/wiki/Уравнение_Гаммета)
+
+[Hammett equation, with some substituent constants](https://ja.wikipedia.org/wiki/ハメット則)
+
+<img width="250" height="374" alt="image" src="https://github.com/user-attachments/assets/fc78c081-5583-4091-ab26-08602ad77850" />
+
+Die allgemeine Form der [Gleichung](https://de.wikipedia.org/wiki/Hammett-Gleichung) lautet:
+
+[<img width="179" height="26" alt="image" src="https://github.com/user-attachments/assets/96bbec1b-882d-43aa-8ee7-9f409b8e4618" />
+](https://de.wikipedia.org/wiki/Hammett-Gleichung)
+
+___
+___
+
 clicked c after max zoom (10), works only c too
 
 <img width="957" height="438" alt="image" src="https://github.com/user-attachments/assets/d8df979e-305e-4e14-9ec7-e1bee6120970" />
