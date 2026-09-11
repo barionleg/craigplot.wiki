@@ -22,6 +22,11 @@ clicked c after max zoom (10), works only c too
 ___
 ___
 
+for some calculations, may need other tools listed in wiki, or in lists of listed repositories, tack!
+
+<img width="500" height="198" alt="image" src="https://github.com/user-attachments/assets/2b18bdf0-bbbe-4b5b-b23f-0c36ed0b22b6" />
+
+
 https://barionleg.github.io/craigplot/chemrxiv.14215964.v1.pdf
 
 <img width="813" height="538" alt="image" src="https://github.com/user-attachments/assets/34ccbefb-b705-4c7d-97b1-7468e6efd456" />
